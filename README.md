@@ -1,5 +1,8 @@
 # localmd-links
 
+[![Tests](https://github.com/mifeixue/localmd-links/actions/workflows/tests.yml/badge.svg)](https://github.com/mifeixue/localmd-links/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A zero-dependency command-line tool that finds broken **local** links in Markdown
 documentation.
 
@@ -17,8 +20,23 @@ requests.
 
 ## Requirements
 
-- Python 3.10 or newer
+- Python 3.9 or newer
 - No third-party packages
+
+## Installation
+
+Install the command from a local checkout:
+
+```bash
+python3 -m pip install .
+localmd-links .
+```
+
+Or run it directly without installing:
+
+```bash
+python3 localmd_links.py .
+```
 
 ## Usage
 
